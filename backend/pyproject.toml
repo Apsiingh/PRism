@@ -1,0 +1,10 @@
+[project]
+name = "prism-backend"
+version = "0.1.0"
+description = "PRism - Multi-Agent AI Pull-Request Review System"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_mode = "auto"
+testpaths = ["tests"]
